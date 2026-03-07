@@ -1,6 +1,38 @@
 # Heap-Of-Students-Part2
 Part 2 heap of students lab 
 
+```mermaid
+classDiagram
+class Address {
+  - street: string
+  - city : string
+  - state: string
+  - zip: string
+  + init(street, city, state, zip)
+  + pringAddress() void
+}
+class Student {
+  - firstName: string
+  - lastName: string
+  - credits: string 
+  - address: Address
+  - dob: Date
+  - grad: Date
+  + Student()
+  + ~Student()
+  + init(csvLine: string)
+  + getFirstName(): string
+  + getLastName(): string
+  + printStudent(): void
+}
+class Date {
+  - date: string
+  + init(date: string)
+  + printDate(): void
+}
+```
+
+
 loadStudents:
   - open file students.csv
   - while file has lines to read:
